@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Seblak Nampol — Menu Digital</title>
+
+  <meta
+    name="description"
+    content="Menu digital Seblak Nampol. Pilih menu favoritmu dan pesan dengan mudah."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+
+      <a href="#" class="logo">
+        <span class="logo-icon">🌶️</span>
+        <span>Seblak<span>Nampol</span></span>
+      </a>
+
+      <a href="#lokasi" class="location-button">
+        📍 Lokasi
+      </a>
+
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <div class="badge">
+        🔥 Favorit pelanggan
+      </div>
+
+      <h1>
+        Seblak pedas,<br>
+        <span>bikin nagih.</span>
+      </h1>
+
+      <p>
+        Pilih menu favoritmu dan pesan langsung
+        tanpa ribet.
+      </p>
+
+      <a href="#menu" class="hero-button">
+        Lihat Menu
+        <span>↓</span>
+      </a>
+
+    </div>
+
+    <div class="hero-image">
+
+      <div class="hero-circle"></div>
+
+      <img
+        src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85"
+        alt="Seblak"
+      >
+
+      <div class="floating-card">
+
+        <span>⭐</span>
+
+        <div>
+          <strong>4.9/5</strong>
+          <small>Rating pelanggan</small>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MENU -->
+  <main id="menu" class="menu-section">
+
+    <div class="section-header">
+
+      <div>
+        <span class="section-label">
+          MENU KAMI
+        </span>
+
+        <h2>
+          Pilih favoritmu
+        </h2>
+      </div>
+
+      <p>
+        Dibuat fresh setiap hari<br>
+        dengan bahan berkualitas.
+      </p>
+
+    </div>
+
+
+    <!-- CATEGORY -->
+    <div class="categories">
+
+      <button
+        class="category active"
+        data-category="all">
+        Semua
+      </button>
+
+      <button
+        class="category"
+        data-category="seblak">
+        🍜 Seblak
+      </button>
+
+      <button
+        class="category"
+        data-category="snack">
+        🍗 Snack
+      </button>
+
+      <button
+        class="category"
+        data-category="drink">
+        🥤 Minuman
+      </button>
+
+    </div>
+
+
+    <!-- PRODUCTS -->
+    <div class="products" id="products">
+
+
+      <!-- SEBLAK ORIGINAL -->
+      <article
+        class="product-card"
+        data-category="seblak">
+
+        <div class="product-image">
+
+          <span class="popular">
+            TERLARIS
+          </span>
+
+          <img
+            src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85"
+            alt="Seblak Original"
+          >
+
+        </div>
+
+        <div class="product-content">
+
+          <div class="product-title">
+
+            <h3>
+              Seblak Original
+            </h3>
+
+            <span>
+              🌶️
+            </span>
+
+          </div>
+
+          <p>
+            Kerupuk, makaroni, telur dan sayuran
+            dengan kuah seblak khas.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong>
+              Rp10.000
+            </strong>
+
+            <a
+              class="order-button"
+              href="https://wa.me/6281234567890"
+              target="_blank">
+              Pesan
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- SEBLAK CEKER -->
+      <article
+        class="product-card"
+        data-category="seblak">
+
+        <div class="product-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=700&q=85"
+            alt="Seblak Ceker"
+          >
+
+        </div>
+
+        <div class="product-content">
+
+          <div class="product-title">
+
+            <h3>
+              Seblak Ceker
+            </h3>
+
+            <span>
+              🔥
+            </span>
+
+          </div>
+
+          <p>
+            Seblak gurih pedas dengan ceker ayam
+            yang empuk dan lezat.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong>
+              Rp15.000
+            </strong>
+
+            <a
+              class="order-button"
+              href="https://wa.me/6281234567890"
+              target="_blank">
+              Pesan
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- SEBLAK KOMPLIT -->
+      <article
+        class="product-card"
+        data-category="seblak">
+
+        <div class="product-image">
+
+          <span class="popular">
+            FAVORIT
+          </span>
+
+          <img
+            src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=85"
+            alt="Seblak Komplit"
+          >
+
+        </div>
+
+        <div class="product-content">
+
+          <div class="product-title">
+
+            <h3>
+              Seblak Komplit
+            </h3>
+
+            <span>
+              🔥
+            </span>
+
+          </div>
+
+          <p>
+            Kerupuk, telur, ceker, bakso,
+            sosis dan makaroni.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong>
+              Rp20.000
+            </strong>
+
+            <a
+              class="order-button"
+              href="https://wa.me/6281234567890"
+              target="_blank">
+              Pesan
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- CIRENG -->
+      <article
+        class="product-card"
+        data-category="snack">
+
+        <div class="product-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=85"
+            alt="Cireng"
+          >
+
+        </div>
+
+        <div class="product-content">
+
+          <div class="product-title">
+
+            <h3>
+              Cireng
+            </h3>
+
+            <span>
+              ✨
+            </span>
+
+          </div>
+
+          <p>
+            Cireng renyah dengan bumbu
+            pedas gurih.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong>
+              Rp8.000
+            </strong>
+
+            <a
+              class="order-button"
+              href="https://wa.me/6281234567890"
+              target="_blank">
+              Pesan
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- ES TEH -->
+      <article
+        class="product-card"
+        data-category="drink">
+
+        <div class="product-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=85"
+            alt="Es Teh"
+          >
+
+        </div>
+
+        <div class="product-content">
+
+          <div class="product-title">
+
+            <h3>
+              Es Teh Manis
+            </h3>
+
+            <span>
+              🥤
+            </span>
+
+          </div>
+
+          <p>
+            Es teh manis dingin yang cocok
+            menemani seblak pedas.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong>
+              Rp5.000
+            </strong>
+
+            <a
+              class="order-button"
+              href="https://wa.me/6281234567890"
+              target="_blank">
+              Pesan
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- ES JERUK -->
+      <article
+        class="product-card"
+        data-category="drink">
+
+        <div class="product-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=85"
+            alt="Es Jeruk"
+          >
+
+        </div>
+
+        <div class="product-content">
+
+          <div class="product-title">
+
+            <h3>
+              Es Jeruk
+            </h3>
+
+            <span>
+              🍊
+            </span>
+
+          </div>
+
+          <p>
+            Jeruk segar dengan rasa manis
+            dan menyegarkan.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong>
+              Rp7.000
+            </strong>
+
+            <a
+              class="order-button"
+              href="https://wa.me/6281234567890"
+              target="_blank">
+              Pesan
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+  <!-- LOKASI -->
+  <section
+    class="location-section"
+    id="lokasi">
+
+    <div class="location-content">
+
+      <span class="section-label">
+        KUNJUNGI KAMI
+      </span>
+
+      <h2>
+        📍 Lokasi Seblak Nampol
+      </h2>
+
+      <p>
+        Datang langsung dan nikmati seblak
+        favoritmu dalam keadaan fresh.
+      </p>
+
+      <div class="location-detail">
+
+        <div class="location-icon">
+          📍
+        </div>
+
+        <div>
+          <strong>
+            Alamat
+          </strong>
+
+          <p>
+            Jl. Raya Karangsembung,
+            Karangsembung, Jawa Barat
+          </p>
+        </div>
+
+      </div>
+
+      <div class="location-detail">
+
+        <div class="location-icon">
+          🕐
+        </div>
+
+        <div>
+          <strong>
+            Jam Buka
+          </strong>
+
+          <p>
+            Setiap hari · 10.00 — 22.00
+          </p>
+        </div>
+
+      </div>
+
+      <a
+        class="maps-button"
+        href="https://www.google.com/maps/search/?api=1&query=Seblak+Nampol+Karangsembung"
+        target="_blank">
+        Buka Google Maps →
+      </a>
+
+    </div>
+
+
+    <div class="map-box">
+
+      <div class="map-placeholder">
+
+        <span>
+          📍
+        </span>
+
+        <strong>
+          Seblak Nampol
+        </strong>
+
+        <p>
+          Karangsembung, Jawa Barat
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-logo">
+      🌶️ SeblakNampol
+    </div>
+
+    <p>
+      Seblak pedas dengan rasa yang bikin kembali lagi.
+    </p>
+
+    <div class="footer-bottom">
+      © 2026 SeblakNampol. All rights reserved.
+    </div>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
